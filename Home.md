@@ -36,14 +36,20 @@ The application uses mongodb to store data, without it an error will be logged a
  
 * run dev-server
 
->     npm web-dev
+>     npm run web-dev
 
 * go to the webpack dev-server [page] (http://localhost:8080/webpack-dev-server/)
 
 
 ## Testing
-### run specs:
->     npm test ./test/src/validation/lapDistanceSpec.js
+### run back-end tests:
+>     npm run test-back
+
+### run front-end tests:
+>     npm run test-front
+
+### run all tests:
+>     npm test
 
 ### run one spec file while debugging
 * open .vscode/launch.json
