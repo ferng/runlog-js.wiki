@@ -25,7 +25,8 @@ The application uses mongodb to store data, without it an error will be logged a
 ### building
 * public/bundle.js
 
->    npm webpack
+    npm webpack
+
 
 ### local instance:
 * run mongodb
