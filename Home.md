@@ -32,7 +32,7 @@ The application uses mongodb to store data, without it an error will be logged a
 * start up server:
 
 >     npm start
-    npm run start-plain
+     npm run start-plain
  
 * run dev-server
 
