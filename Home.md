@@ -32,25 +32,25 @@ The application uses mongodb to store data, without it an error will be logged a
 * run mongodb
 * start up server:
 
->    npm start
->    npm run start-plain
+>     npm start
+>     npm run start-plain
  
 * run dev-server
 
->    npm run web-dev
+>     npm run web-dev
 
 * go to the webpack dev-server [page] (http://localhost:8080/webpack-dev-server/)
 
 
 ## Testing
 ### run back-end tests:
->    npm run test-back
+>     npm run test-back
 
 ### run front-end tests:
->    npm run test-front
+>     npm run test-front
 
 ### run all tests:
->    npm test
+>     npm test
 
 ### run one spec file while debugging
 * open .vscode/launch.json
