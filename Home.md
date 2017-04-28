@@ -60,3 +60,11 @@ The application uses mongodb to store data, without it an error will be logged a
 ## Logging
 * change configuration if appropriate (see above)
 * log file currently set to (runlog.log.json)
+
+
+## Documentation
+### Generate API documentation:
+>     npm run docs
+
+### Generate project developer documentation:
+>     npm run docs-internal
