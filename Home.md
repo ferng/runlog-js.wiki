@@ -29,7 +29,11 @@ scp runlog.tar.gz user@host:runlog.tar.gz
 tar -C apps/runlog -zxvf runlog.tar.gz
 cd apps/runlog
 npm install --only=prod
+```
 
+* start up runlog
+```bash
+nohup node bundle-back.js
 ```
 
 ## Development
