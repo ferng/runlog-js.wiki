@@ -33,7 +33,7 @@ npm install --only=prod
 
 * start up runlog
 ```bash
-nohup node bundle-back.js
+nohup node bundle-back.js &
 ```
 
 ## Development
