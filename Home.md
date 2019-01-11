@@ -8,9 +8,29 @@ The application uses mongodb to store data, without it an error will be logged a
 * **config.js**: server port, database, log location
 
 ### deployment:
-* build bundle.js (see below)
-* copy everything to some directory
+* build bundles
+```bash
+# front end
+npm run web-front
 
+# backend end
+npm run web-back
+
+# package up files
+./build.sh
+```
+
+* deploy
+```bash
+# copy to server
+scp runlog.tar.gz user@host:runlog.tar.gz
+
+# on server
+tar -C apps/runlog -zxvf runlog.tar.gz
+cd apps/runlog
+npm install --only=prod
+
+```
 
 ## Development
 * ES6
