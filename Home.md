@@ -20,12 +20,15 @@ The application uses mongodb to store data, without it an error will be logged a
 
 ### environment
 * eslint (with google's style)
-* ide (visual studio code): configuration in [github] (https://github.com/ferng/config/tree/master/visualStudioCode)
+* vim: configuration in [github] (https://github.com/ferng/config/tree/master/visualStudioCode)
 
 ### building
-* public/bundle.js
-
->     npm webpack
+* front end
+>     npm run web-front
+* backend end
+>     npm run web-back
+* package up files
+> 
 
 
 ### local instance:
