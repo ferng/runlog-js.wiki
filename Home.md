@@ -2,7 +2,7 @@
 * Enter and review runs, as in a regular running log, not wanting to rely on my garmin and it's website to review past data many years hence
 
 ## Running runlog-js
-The application uses mongodb to store data, without it an error will be logged and the application will end (to be honest, as it's effectively a db front end it's pretty much useless without a db!)
+The application uses sqlite to store data, without it an error will be logged and the application will end (to be honest, as it's effectively a db front end it's pretty much useless without a db!)
 
 ### configuration
 * **config.js**: server port, database, log location
